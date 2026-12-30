@@ -1,0 +1,7 @@
+﻿対象,試行,フレーム数,95%点(ms),99%点(ms),50ms超(回),画面幅,画面高さ,DPR,画質,描画環境,コース,起動から発車操作(ms)
+修正版,1,65112,9.2,9.7,4,800,450,2,高画質,"ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",銀座の街めぐり（全区間）,1123
+第345版,1,65613,9.1,9.4,1,800,450,2,高画質,"ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",銀座の街めぐり（全区間）,669
+第326版,1,63202,9.2,9.5,5,800,450,2,高画質,"ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",銀座の街めぐり（全区間）,556
+修正版,2,64021,9.2,9.5,2,800,450,2,高画質,"ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",銀座の街めぐり（全区間）,758
+第326版,2,66303,9.2,9.4,3,800,450,2,高画質,"ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",銀座の街めぐり（全区間）,571
+第345版,2,63200,9,9.4,5,800,450,2,高画質,"ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",銀座の街めぐり（全区間）,397

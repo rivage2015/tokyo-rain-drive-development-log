@@ -1,0 +1,9 @@
+﻿コース,段階,コミット,試行,距離(m),所要時間(秒),フレーム数,95%点(ms),99%点(ms),50ms超(回),発進操作の初回(ms),走行中のみの50ms超(回),最長(ms),画質調整(回),CSS幅,CSS高さ,DPR,終了時の描画バッファ幅,高さ,画質,描画環境,判定区間
+東京夜景めぐり,第345版,afb921a,1,1980.1,214.7,25579,9.2,9.5,3,961.3,2,961.3,0,1512,827,2,2403,1314,高画質,"ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",東京駅・丸の内通過
+東京夜景めぐり,④ CPU店舗の事前生成,4461489,1,1980.1,209.1,24944,9.1,9.4,2,819.1,1,819.1,2,1512,827,2,2175,1189,高画質,"ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",東京駅・丸の内通過
+銀座の街めぐり,第345版,afb921a,1,3450.8,586.9,70083,9.1,9.4,1,2294.8,0,2294.8,0,1512,827,2,2403,1314,高画質,"ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",到着
+銀座の街めぐり,変更前,e2af445,1,3450.8,542.7,64961,9.1,9.4,5,503,4,503,0,1512,827,2,2403,1314,高画質,"ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",到着
+銀座の街めぐり,① 画質調整,a2a7d1a,1,3450.8,551.6,65844,9.1,9.4,9,560.2,8,592.2,9,1512,827,2,2403,1314,高画質,"ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",到着
+銀座の街めぐり,② 対向車,08e9e44,1,3450.8,524.8,62791,9.1,9.4,6,485.3,5,485.3,0,1512,827,2,2403,1314,高画質,"ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",到着
+銀座の街めぐり,③ 街区の分割生成,afa4d4d,1,3450.8,524.4,62795,9.1,9.4,4,509.1,3,509.1,0,1512,827,2,2403,1314,高画質,"ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",到着
+銀座の街めぐり,④ CPU店舗の事前生成,4461489,1,3450.8,541.7,64874,9.1,9.4,2,516.5,1,516.5,0,1512,827,2,2403,1314,高画質,"ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",到着
